@@ -1,0 +1,28 @@
+I need a story for 60seconds youtube short video it should be more engaged,
+in this i want atleast 10scenes each scene should be 6seconds, 
+i want to generate image for this,
+so i need prompt for image generation and narration using edge-tts, 
+so voice over narration also give me scene by scene and voice over narration should get match with timing.
+
+---give me prompt and narration script, I need prompt for cinematic effect
+
+"A story based on spirtiuality murgan god of hindiusm" in tamil
+
+I need narration lines like this and also narration should more like native speaker not pure tamil
+
+narration_lines = [
+    "scene1",
+    "scene2",
+    "scene3",
+    "scene4",
+    "scene5",
+    "scene6",
+    "scene7",
+    "scene8",
+    "scene9",
+    "scene10",
+]
+
+I need title and description for this video short it should be seo based give in tamil and english combination also give the hashtags & tags for high reach.
+
+Title should based on the human emotion either by greed or fear to get more reach since human emotion more based on greed or fear.
